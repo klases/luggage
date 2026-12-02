@@ -70,6 +70,18 @@ class VisualWritingPackagingTests(unittest.TestCase):
         p.write_text(p.read_text().replace('name: visual-markdown-writing', 'name: wrong'))
         self.assertTrue(any('does not match folder' in e for e in checker.check(self.space)))
 
+    def set_description(self, description):
+        p = self.entry()
+        p.write_text(p.read_text().replace('description: Explain a document clearly.', f'description: {description}'))
+
+    def test_description_with_trigger_phrases_is_accepted(self):
+        self.set_description('Explain a document clearly. Use when ' + 'a reader asks for a clearer note, ' * 11)
+        self.assertEqual(checker.check(self.space), [])
+
+    def test_description_over_spec_limit_is_reported(self):
+        self.set_description('x' * 1025)
+        self.assertTrue(any('overlong description' in e for e in checker.check(self.space)))
+
     def test_missing_reference_link_is_reported(self):
         p = self.entry()
         p.write_text(p.read_text().replace('[principles](references/principles.md)', 'principles'))

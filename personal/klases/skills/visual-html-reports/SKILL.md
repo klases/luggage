@@ -1,6 +1,6 @@
 ---
 name: visual-html-reports
-description: Build explanatory, navigable HTML report pages.
+description: Build standalone, self-contained HTML report pages around explanatory drawings, linked navigation and traceable sources, then check them in a browser. Use when asked for an HTML report, or for a research write-up, technical explanation, comparison or handover delivered as a web page. For a maintained Markdown or Obsidian note, use visual-markdown-writing.
 license: MIT
 metadata:
   author: Claes Eklund, with Bob

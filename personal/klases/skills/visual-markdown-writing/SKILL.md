@@ -1,6 +1,6 @@
 ---
 name: visual-markdown-writing
-description: Structure Markdown for visual, selective reading.
+description: "Structure Markdown and Obsidian notes for selective, visual reading: a short answer up front, informative headings, focused drawings each with a short walkthrough, and qualifications kept beside their claims. Use when writing or revising a substantial note, technical guide, research brief or handover, or when asked to make a document easier to skim, navigate or understand. For standalone HTML reports, use visual-html-reports."
 license: MIT
 metadata:
   author: Claes Eklund, with Bob

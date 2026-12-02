@@ -12,6 +12,7 @@ SKILLS = ('visual-markdown-writing', 'visual-html-reports')
 REFERENCE = Path('references/principles.md')
 SOURCE = Path('writing/visual-writing-principles.md')
 LINK = re.compile(r'\[[^\]\n]*\]\(([^)\s]+)\)')
+DESCRIPTION_MAX = 1024  # Agent Skills spec limit; room for "Use when ..." trigger phrases.
 
 
 def check(space):
@@ -48,7 +49,7 @@ def check(space):
         if not declared or declared[1] != name:
             errors.append(f'{name}: declared name does not match folder')
         description = re.search(r'^description:\s*(.*?)\s*$', header[1], re.M)
-        if not description or not description[1] or len(description[1]) > 60:
+        if not description or not description[1] or len(description[1]) > DESCRIPTION_MAX:
             errors.append(f'{name}: missing or overlong description')
         if '(references/principles.md)' not in text:
             errors.append(f'{name}: entry point does not link its shared reference')
