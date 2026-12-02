@@ -1,9 +1,7 @@
 # Shared visual writing principles
 
-This is the maintained source for both visual writing skills. Their `references/principles.md`
-files are byte-identical distribution copies so either skill can be installed alone. Edit this
-source, update both copies in the same PR, and run the checks below. Git history identifies revisions;
-there is no independently edited runtime rulebook.
+These principles are shared by both visual writing skills. Each skill bundles an identical
+`references/principles.md` so either skill can be installed independently.
 
 ## Reader and scope
 
@@ -117,43 +115,3 @@ Much of this evidence concerns education, not expert consultation of technical r
 Stable geometry and the exact local reading sequence above are inferred applications and reader preferences,
 not a demonstrated universal treatment. Do not present “reduced cognitive load” as a measured mechanism
 without supporting evidence. Navigation, correctness, comfort, speed and delayed recall are distinct outcomes.
-
-## Refining the method through PRs
-
-1. Classify feedback: a one-document correction, an explicit reusable preference, a possible recurring
-   problem, or a research question. Discussion and dissatisfaction do not automatically authorize
-   artifact rewrites, repository changes or public disclosure.
-2. Record a minimal observation and a concrete example privately. Keep diagnoses, private documents,
-   credentials and raw conversations out of the repository. Publish only approved sanitized examples.
-3. Propose the smallest useful rule change. Refine existing instructions instead of accumulating
-   overlapping rules. A personal preference can justify a personal default without experimental proof;
-   label evidence-backed findings, guidance and hypotheses separately.
-4. When more research is requested, define a focused question and permitted scope. Prefer original
-   studies and first-party guidance, inspect decisive methods/results where accessible, and report
-   contrary evidence, populations, tasks and access limits. Research does not automatically make a rule.
-5. Try a representative passage and compare readability with fidelity. An optional matched reading trial
-   can compare locating a rule/exception, explaining a new case and later recall, recording preference
-   separately. Avoid burdening ordinary review with mandatory reader testing or claiming population effects.
-6. Follow repository approval gates before editing, committing, pushing or opening a PR. This skill
-   does not itself grant standing publication authority. Use a feature branch and an unmerged PR when
-   authorized; do not push to main, merge, broaden credentials or add a scheduled job as part of learning.
-7. A PR states the observation, proposed instruction change, sanitized before/after example, evidence,
-   checks and remaining uncertainty. A shared-method change updates this source and both distribution
-   copies together. A format-only lesson changes only the relevant format skill where appropriate.
-8. Leave the reviewed installed method unchanged while a proposal is pending. After the owner merges
-   and authorizes activation, update the intended installation, record the merged revision and verify
-   loading. Verify discovery separately from actual use on a document. Do not silently maintain a
-   second local method; do not rewrite existing documents or other profiles as a side effect.
-
-Before a repository commit, run from its root:
-
-```sh
-python3 personal/klases/scripts/check-visual-writing.py
-python3 -m unittest discover -s personal/klases/tests -p 'test_visual_writing.py' -v
-bash scripts/validate.sh
-```
-
-The checker protects packaging consistency; the tests exercise that checker. Neither establishes
-writing quality, empirical effectiveness, native host discovery or visual rendering. Apply the relevant
-format skill's verification to actual documents. The installed skill bundles do not need this repository
-checker to guide writing; it is maintainer tooling, not a runtime dependency.

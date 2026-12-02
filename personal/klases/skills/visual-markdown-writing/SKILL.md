@@ -74,8 +74,7 @@ Markdown layout limitations to a different medium. Neither skill must be install
 
 7. Apply only authorized changes using the host's normal file-edit tools. Keep appropriate recovery
    outside a synced document tree. Deliver the actual Markdown and companion images as a usable set,
-   report meaningful changes and limits, and use the shared PR refinement procedure for reusable lessons.
-   Feedback on this note is not automatically permission to publish a skill update.
+   report meaningful changes and limits.
 
    **Done:** the artifact exists, links resolve and the completion claim matches inspected evidence.
 

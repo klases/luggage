@@ -84,8 +84,7 @@ convert notes into web pages or to build an application, framework or service.
 
 7. Deliver the actual HTML file through the available interface with a concise account of what was
    checked. A filename without an accessible artifact does not fulfill a request to see a report.
-   Keep source authority clear and use the shared PR refinement procedure for reusable feedback.
-   Do not update installed skills, publish private examples or rewrite other reports as a side effect.
+   Keep source authority clear. Do not publish private examples or rewrite other reports as a side effect.
 
    **Done:** the report is available to the reader and verification claims match observations.
 
