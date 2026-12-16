@@ -2,7 +2,7 @@
 
 Pick aspects by affected behavior and user intent, not only changed filenames. A compact review can cover multiple aspects in one pass.
 
-On a large or high-risk change, Behavioral tests and Security run by default. Opt out of one only when the change has no surface for it: no executable behavior for Behavioral tests, nothing in Security's trigger for Security. Record the opt-out and its reason in coverage. A pass's claim that the tests or guards already suffice is the specialist's question to check, not a reason to opt out. Then add up to two more aspects whose triggers appear in the change. On a large change that is mostly TypeScript, TypeScript runs by default as well.
+On a large or high-risk change, Behavioral tests and Security run by default. Opt out of one only when the change has no surface for it: no executable behavior for Behavioral tests, nothing in Security's trigger for Security. Record the opt-out and its reason in coverage. A pass's claim that the tests or guards already suffice is the specialist's question to check, not a reason to opt out. Then add up to two more aspects whose triggers appear in the change. When the change touches TypeScript that carries logic, the TypeScript aspect also runs by default, whatever the size of the change, so the main pass can spend its budget on the task and the tracing.
 
 When an independent pass is useful and the host permits it, give each specialist a bounded assignment, pinned inputs, trusted policy, allowed tools and a concrete question.
 
