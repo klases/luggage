@@ -32,6 +32,7 @@ The compiler stops checking at each of these. Trace the value to where it came f
 - Time and locale: `new Date()` parsed from a string without a zone, date arithmetic in local time where UTC or the venue's zone is meant, `toLocaleString` without an explicit locale in logic.
 - Floating-point arithmetic on money; rounding in more than one place.
 - Spread or `Object.assign` that silently overwrites a field, or shallow copies where nested data is later mutated.
+- Branches the types already rule out: the `else` or `: fallback` left after narrowing a union, or `?.`/`??` on a value typed non-nullable. Open the union's definition, generated types included, and count its members before deciding a branch can run.
 
 ## React and hook anti-patterns
 
@@ -68,10 +69,12 @@ Signs:
 - Tests for the change that mock a repository, client or clock only to reach a calculation, or that assert on calls instead of results.
 - Calculations (prices, availability, permissions, date ranges, validation, mapping between shapes) written inline in a component body or a database transaction.
 - `Date.now()` or config read in the middle of the logic instead of passed in.
+- A precedence or fallback chain that decides what the user sees (first of a translated key, a server message, a default), inside a hook or component.
+- A pure helper the change adds but keeps file-private and untested. Suggest exporting it and name its table cases.
 
 Write the suggestion with the extraction spelled out: the pure function's name, its parameters (including the clock or config value passed in), its return type, and what stays in the shell. Example: "`applyDiscount` reads `Date.now()` and the repository inside the price loop, so testing the weekend rule needs a mocked clock and repository. Extract `discountFor(booking: Booking, now: Date, rules: DiscountRule[]): Money` and keep the fetch and save in `applyDiscount`." Name the cases the pure function would let a table test cover. Priority is **should** when the logic carries business rules the change touches, **consider** otherwise.
 
-Do not suggest extraction for a function that only forwards to I/O, or where the pure part is a single expression.
+Do not suggest extraction for a function that only forwards to I/O, or where the pure part is a single expression, unless that expression encodes a precedence or mapping the user sees.
 
 ## Simpler code
 

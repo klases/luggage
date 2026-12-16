@@ -62,3 +62,5 @@ Each suggestion names the reader's cost in concrete terms ("to know whether `ref
 ## Conventions
 
 From each convention doc that applies to the changed files (see SKILL.md, Intake), list the rules that can be checked against code: for example "design tokens only, no arbitrary Tailwind values", "do not import generated GraphQL types", "use `@eversports/lists` for array helpers". Check every rule against the changed lines and the code immediately around them: the enclosing function, component or hook, and the code the change calls into or copies from. A violation in that surrounding code counts when the change extends it, copies it or depends on it, and is marked pre-existing. Older code the change does not touch is out of scope. Write "no convention violations" only after checking every rule on the list; otherwise name the rules you did not check.
+
+Nearest siblings are unwritten conventions. Compare each new API surface (GraphQL argument or input, DTO, props, error id) with the closest existing one of the same kind in the same module: nullability, defaults, naming, validation. A difference the change does not explain is a small issue.
