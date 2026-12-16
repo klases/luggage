@@ -197,7 +197,7 @@ The coordinator resolves scope, chooses the workflow and assembles the result. T
 
 ## What you get—and what remains separate
 
-A report opens with a verdict (approve, approve-with-comments or request-changes), then identifies the reviewed revision and scope, supported findings with locations and triggering conditions, up to five maintainability suggestions, recommendations or owner questions, and verification/coverage limits. Impact and confidence are separate. Zero findings is valid, not proof that the change is correct.
+A report opens with a verdict (approve, approve-with-comments or request-changes), then identifies the reviewed revision and scope, supported findings with locations and triggering conditions, up to five maintainability suggestions, up to ten small issues, recommendations or owner questions, and verification/coverage limits. Impact and confidence are separate. Zero findings is valid, not proof that the change is correct.
 
 The native Claude agents have read/search tools only. Tests, builds and targeted mutations require separate authorization and a coordinator-provided controlled execution environment. A request for a deeper review does not itself grant execution permission. Fixes, commits, pushes, GitHub comments and merge decisions are separate actions. The only files the skill writes are the report in `report` mode and the config in `setup`.
 
@@ -205,6 +205,7 @@ The native Claude agents have read/search tools only. Tests, builds and targeted
 
 - [SKILL.md](SKILL.md): coordinating instructions.
 - [Investigation](references/investigation.md): the task, implementation, verification and maintainability steps every reviewer follows, including checking the change against its spec and acceptance criteria.
+- [TypeScript](references/typescript.md): type-system escapes, anti-patterns, hidden side effects and pure-function extractions, read when a change touches TypeScript.
 - [Config](references/config.md) and [report mode](references/report.md): the config fields and resolution, and the report file and summary.
 - [Review contract](references/review-contract.md): evidence, severity, suggestion priority, the blocks-merge flag and candidate dispositions.
 - [Workflows](references/workflows.md) and [host support](references/hosts.md): interaction, delivery and runtime limits.

@@ -18,6 +18,10 @@ A maintainability suggestion is a candidate of kind `maintainability`, with IDs 
 
 Suggestions use the same evidence, confidence and dispositions as defects. A suggestion that turns out to hide a reachable fault becomes a defect with its own severity.
 
+## Small issues
+
+Low-severity defects and **nit** suggestions are small issues. They need the same evidence as any finding, but the trace and the consequence may be one line each, and they are never sent to a challenger. Report at most ten, highest cost first, and count the rest in coverage. They keep their `F` or `M` IDs and their ratings.
+
 ## Evidence
 
 - Seek disconfirming evidence: other callers, guards, intended behavior and existing tests. A style preference or speculative concern is not a confirmed defect.

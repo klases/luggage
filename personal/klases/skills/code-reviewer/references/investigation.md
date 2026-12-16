@@ -6,6 +6,18 @@ A fresh reviewer gets the required outcome and raw evidence before the builder's
 
 Address each responsibility below (task, implementation, verification and maintainability), or explain concrete inapplicability.
 
+## What to look for
+
+The responsibilities below say how to investigate. This is what you are looking for, most important first:
+
+1. Bugs: broken behavior, wrong logic, unhandled null or error paths, races, data loss, a promise from the task that the code does not keep.
+2. Security: authorization gaps, injection, leaked secrets or personal data (including in logs), missing validation at trust boundaries.
+3. Fragile code: swallowed errors, missed edge cases, a fix applied to one caller while sibling callers of the same shared function stay broken.
+4. Weak verification: non-trivial new logic without a test, or a test that would pass with the fault in place.
+5. Simpler code, only with a concrete maintenance or correctness cost and always with the replacement named: a reimplemented standard library or platform feature, a new dependency for a few lines, an abstraction with one user, dead code, logic that can be much shorter.
+
+For TypeScript, also work through [typescript](typescript.md): type-system escapes, correctness and React anti-patterns, hidden side effects, and logic that would be testable as a pure function.
+
 ## Task
 
 Does the change do what was promised?
@@ -41,6 +53,6 @@ Will the next developer understand, change and test this code without strain? Ju
 
 1. **Readability.** Find names, control flow and data shapes that mislead or hide intent: a name that says less than or something other than what the code does, nesting that buries the main path, a magic value, a comment that restates code while the reason goes unstated.
 2. **Cognitive load.** Count what a reader must hold at once to follow one behavior: flags and modes threaded through layers, state spread across files, implicit ordering, conditionals over a type that a map or enum entry would express, an abstraction used once.
-3. **Testability.** Find what blocks a focused test of the changed behavior: a hidden clock, environment or global; logic tangled with I/O; a dependency created inside instead of passed in; a test that must mock past the boundary it claims to check. Name the seam that would make the behavior testable.
+3. **Testability.** Find what blocks a focused test of the changed behavior: a hidden clock, environment or global; logic tangled with I/O; a dependency created inside instead of passed in; a test that must mock past the boundary it claims to check. Name the seam that would make the behavior testable; when a decision is mixed with I/O, propose the pure function by signature (see [typescript](typescript.md#testability-move-logic-into-a-pure-function)).
 
 Each suggestion names the reader's cost in concrete terms ("to know whether `refund` emails, follow 3 flags through 2 files"), the location, and a concrete rewrite that preserves behavior. A preference without a nameable cost is not a suggestion. Rate it with a priority from the [review contract](review-contract.md#maintainability-suggestions); report at most five, highest reader cost first, and count the rest in coverage.

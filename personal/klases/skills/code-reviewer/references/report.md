@@ -33,8 +33,9 @@ Then, in order:
 1. Verdict, repo, PR, base and head SHAs, date, and whether settings came from a repo entry or the global fallback.
 2. The summary table below.
 3. Each finding in full: ID, location, trigger, trace, consequence, evidence type, confidence, correction or check, and origin (introduced, newly exposed or pre-existing).
-4. Owner questions.
-5. Coverage: files and aspects covered, exclusions, unavailable checks, stale inputs, and the status of the previous report's findings.
+4. Small issues, one line each: `ID path:line problem → fix`.
+5. Owner questions.
+6. Coverage: files and aspects covered, exclusions, unavailable checks, stale inputs, and the status of the previous report's findings.
 
 ## Summary in the conversation
 
@@ -48,8 +49,9 @@ Report: <path>
 |----|------|--------|--------|---------|------------|
 | F1 | defect | high | yes | <one line> | <one line> |
 | M1 | maint. | should | – | <one line> | <one line> |
+| M2 | maint. | nit | – | <one line> | <one line> |
 
 Owner questions: <n> · Not covered: <short list>
 ```
 
-Rank defects by severity, blocks-merge first, then maintainability suggestions by priority. With no findings, print the header line and `No findings.` followed by the coverage line.
+Rank defects by severity, blocks-merge first, then maintainability suggestions by priority, then small issues. With no findings, print the header line and `No findings.` followed by the coverage line.
