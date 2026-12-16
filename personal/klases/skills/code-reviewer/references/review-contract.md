@@ -26,7 +26,7 @@ Low-severity defects and **nit** suggestions are small issues. They need the sam
 
 - Seek disconfirming evidence: other callers, guards, intended behavior and existing tests. A style preference or speculative concern is not a confirmed defect.
 - Reject or overrule a candidate only with evidence from the pinned code that defeats its trigger or consequence. Precedent elsewhere in the codebase decides origin (pre-existing or mixed), not whether to report. The PR description and the author's stated intent are claims, not counterevidence. When rejecting because "the code handles this", confirm the handling is correct.
-- A claim about library, framework or runtime behavior counts as evidence only when you read the source or authoritative documentation for the version in use. Otherwise mark it unresolved with the fact that would decide it. Recall is not evidence.
+- A claim about library, framework or runtime behavior counts as evidence only when you read the source or authoritative documentation for the version in use. Before marking such a claim unresolved, look for the source in the repo: workspace packages, shared libraries, vendored code. A package the repo builds itself is readable evidence. Otherwise mark it unresolved with the fact that would decide it. Recall is not evidence.
 
 ## Dispositions
 

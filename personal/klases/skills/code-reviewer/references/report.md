@@ -35,7 +35,7 @@ Then, in order:
 3. Each finding in full: ID, location, trigger, trace, consequence, evidence type, confidence, correction or check, and origin (introduced, newly exposed or pre-existing).
 4. Small issues, one line each: `ID path:line problem → fix`.
 5. Owner questions.
-6. Coverage: files and aspects covered, exclusions, unavailable checks, stale inputs, and the status of the previous report's findings.
+6. Coverage: files and aspects covered, exclusions, unavailable checks, stale inputs, and the status of the previous report's findings. Add one line naming the convention rules checked and any not checked, and one line naming the API producers opened. Keep both to names, not per-file tables.
 
 ## Summary in the conversation
 
