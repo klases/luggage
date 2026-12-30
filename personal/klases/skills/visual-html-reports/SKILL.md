@@ -17,15 +17,16 @@ independently edited authority.
 
 Use for reader-facing research reports, technical explanations, comparisons and handovers delivered
 as HTML pages. For a maintained Markdown or Obsidian note, use `visual-markdown-writing` instead.
-This skill is independently usable and does not require the Markdown skill. It is not a mandate to
-convert notes into web pages or to build an application, framework or service.
+Use the shared writing references installed with the `klases` package.
 
 ## Procedure
 
-1. Read [the shared principles](references/principles.md), complete source material, citation records
-   and applicable project instructions. Establish the reader's task, conclusion, authority and permitted
-   changes before choosing layout. Distinguish reporting, recommendation, hypothetical example and
-   observed result. Preserve the original and evidence when a major presentation revision is authorized.
+1. Read [the writing policy](../../writing/writing-policy.md) and
+   [the visual principles](../../writing/visual-writing-principles.md). Read the complete source material,
+   citation records and applicable project instructions. Establish the reader's task, conclusion, authority
+   and permitted changes before choosing layout. Distinguish reporting, recommendation, hypothetical
+   examples and observed results. Preserve the original and evidence when a major presentation
+   revision is authorized.
 
    **Ready:** the report's purpose and factual boundaries are explicit.
 
@@ -95,7 +96,6 @@ convert notes into web pages or to build an application, framework or service.
 - Folded evidence must not hide a material exception or a decisive access limitation.
 - A screenshot of a native SVG is not a screenshot of the report in a browser.
 - A nice layout, faster reading or a preferred format does not establish better understanding.
-- Keep the shared principles as a distribution copy, not a separately evolving method.
 
 ## Verification
 

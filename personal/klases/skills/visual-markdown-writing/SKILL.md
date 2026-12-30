@@ -16,15 +16,15 @@ into an HTML-conversion or plugin project.
 
 Use for substantial Markdown notes, technical guides, strategies, research briefs and handovers,
 including Obsidian notes and revisions requested for clearer navigation. Scale the method for short
-notes. For a standalone HTML report, use the separate `visual-html-reports` skill instead of applying
-Markdown layout limitations to a different medium. Neither skill must be installed for this one to work.
+notes. For a standalone HTML report, use `visual-html-reports` from the same `klases` package.
 
 ## Procedure
 
-1. Read [the shared principles](references/principles.md) before planning or revising the document.
-   Read the complete current source, applicable project instructions, canonical subject guidance and
-   any required template. Distinguish a review from authorized editing. Identify the reader's question,
-   the main conclusion and the technical meaning that must survive.
+1. Read [the writing policy](../../writing/writing-policy.md) and
+   [the visual principles](../../writing/visual-writing-principles.md). Read the complete current source,
+   applicable project instructions, canonical subject guidance and any required template. Distinguish a
+   review from authorized editing. Identify the reader's question, main conclusion and the technical meaning
+   that must survive.
 
    **Ready:** document, audience, authority and permitted changes are clear.
 
@@ -85,12 +85,10 @@ Markdown layout limitations to a different medium. Neither skill must be install
 - Uniform headings, excessive bold and fragmented bullet lists can hide the reasoning.
 - New terminology must not quietly change an architectural role or test boundary.
 - A clearer caption must not lose a condition, quantifier or important exception.
-- The common principles are an installed distribution copy, not a second independently edited method.
 
 ## Verification
 
 Check the opening, overview, linked navigation, focused local explanation, visible qualifications,
 source ownership, fidelity, image links, heading targets, table shape and realistic figure renders.
 Inspect the actual target application where available; source checks are not a click test or reader
-acceptance. The skill includes its own shared reference and requires no Hermes-specific tools,
-other skill package, external service or repository checker at writing time.
+acceptance. Use the shared references installed with the `klases` package.

@@ -1,7 +1,6 @@
 # Shared visual writing principles
 
-These principles are shared by both visual writing skills. Each skill bundles an identical
-`references/principles.md` so either skill can be installed independently.
+These principles are the shared reference for both visual writing skills in the `klases` package.
 
 ## Reader and scope
 
